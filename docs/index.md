@@ -1,6 +1,6 @@
 # Curso de mecánica de motos — Guía de repaso
 
-Las 29 clases del curso (la 24 tiene dos videos) están resumidas acá en 14 bloques por tema. Los bloques 1 a 8 cubren lo del primer examen; del 9 al 14 es lo que vino después.
+Las 32 clases del curso (la 24 tiene dos videos) están resumidas acá en 16 bloques por tema. Los bloques 1 a 8 cubren lo del primer examen; del 9 al 14 es lo que vino después; el 15 y el 16 son lo último antes del examen final.
 
 La idea es leer un bloque en una sentada, contestarte las preguntas del final sin mirar, y volver al video solo en lo que no te salga. El orden sugerido está en el [plan de repaso](plan.md).
 
@@ -44,6 +44,9 @@ Cada bloque tiene tres partes: **qué se vio**, **datos que hay que saber** (che
 | 27 | 29/10 | Colocación de inserto | [13](bloques/13-insertos.md) |
 | 28 | 05/11 | Torquímetro, tester, diagnóstico | [14](bloques/14-electricidad.md) |
 | 29 | 12/11 | Electricidad: diagnóstico de arranque | [14](bloques/14-electricidad.md) |
+| 30 | 19/11 | Sensores, avance, bujía y grado térmico | [15](bloques/15-encendido-electronico.md) |
+| 31 | 26/11 | AC-CDI, chispómetro y diagnóstico sin chispa | [15](bloques/15-encendido-electronico.md) |
+| 32 | 10/12 | Repaso general, examen y carga de la 110 | [16](bloques/16-repaso-final.md) |
 
 ## Para ir al minuto justo del video
 

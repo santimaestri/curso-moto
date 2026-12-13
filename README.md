@@ -2,7 +2,7 @@
 
 Web: **https://santimaestri.github.io/curso-moto/**
 
-Resumen por tema de las 29 clases del curso, con datos clave y preguntas para chequearse. No incluye videos ni transcripciones.
+Resumen por tema de las 32 clases del curso, con datos clave y preguntas para chequearse. No incluye videos ni transcripciones.
 
 ## Cómo actualizarla
 
@@ -16,7 +16,7 @@ Tres formas de cambiar algo:
 
 ### Agregar una clase o un bloque nuevo
 
-1. Si es un tema nuevo, creá `docs/bloques/15-tema.md` con la misma estructura: *Qué se vio*, *Datos que hay que saber* y *Preguntas para chequearte*.
+1. Si es un tema nuevo, creá `docs/bloques/17-tema.md` con la misma estructura: *Qué se vio*, *Datos que hay que saber* y *Preguntas para chequearte*.
 2. Sumalo al `nav` de `mkdocs.yml`.
 3. Agregá la fila de la clase en la tabla de `docs/index.md`.
 
